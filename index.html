@@ -1,16 +1,16 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Leah D. Roble | Aspiring Digital Platform Artist</title>
   <meta name="description" content="Personal portfolio of Leah D. Roble, an aspiring Digital Platform Artist exploring the intersection of fashion, art, and technology.">
   <meta name="author" content="Leah D. Roble">
-  <meta name="theme-color" content="#0B090F">
+  <meta name="theme-color" content="#F5F1FA">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Leah D. Roble | Aspiring Digital Platform Artist">
   <meta property="og:description" content="Exploring the intersection of fashion, art, and technology.">
-  <link rel="icon" href="assets/icons/image.png" type="image/svg+xml">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;1,6..96,400&family=Jost:wght@300;400;500&family=Onest:wght@100..900&display=swap" rel="stylesheet">
@@ -19,7 +19,7 @@
     // Apply the saved theme before the page paints
     document.documentElement.classList.add('js');
     try {
-      if (localStorage.getItem('theme') === 'light') document.documentElement.dataset.theme = 'light';
+      if (localStorage.getItem('theme') === 'dark') document.documentElement.dataset.theme = 'dark';
     } catch (e) {}
   </script>
   <script src="script.js" defer></script>
@@ -37,7 +37,7 @@
       <a href="#achievement">Achievement</a>
       <a href="#contact">Contact</a>
     </nav>
-    <button class="theme-toggle" type="button">Light mode</button>
+    <button class="theme-toggle" type="button">Dark mode</button>
   </header>
 
   <main id="main">

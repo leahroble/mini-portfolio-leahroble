@@ -17,7 +17,7 @@
   --shadow: 0 24px 60px -30px rgba(112, 39, 160, .8);
   --focus: 0 0 0 4px var(--gold), 0 0 28px 6px rgba(212, 175, 55, .55);
 
-  /* Theme (dark is the default) */
+  /* Dark theme values. The page starts in light mode (see index.html). */
   color-scheme: dark;
   --bg: var(--black);
   --bg-rgb: 11, 9, 15;
