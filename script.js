@@ -1,4 +1,4 @@
-// Mobile menu, light/dark mode, and current-section highlight.
+// Mobile menu, light/dark mode, current-section highlight, cursor spotlight.
 const header = document.querySelector('.site-header');
 const toggle = document.querySelector('.nav-toggle');
 const links = document.querySelectorAll('.nav a');
@@ -45,4 +45,26 @@ if ('IntersectionObserver' in window) {
     });
   }, { rootMargin: '-45% 0px -50% 0px' });
   document.querySelectorAll('main section').forEach(section => spy.observe(section));
+}
+
+// Cursor spotlight
+const spot = document.querySelector('.spot');
+if (spot && matchMedia('(hover: hover)').matches) {
+  addEventListener('pointermove', e => {
+    spot.style.setProperty('--mx', e.clientX + 'px');
+    spot.style.setProperty('--my', e.clientY + 'px');
+  }, { passive: true });
+}
+
+
+// Ribbon: repeat the words until one group is wider than the screen, then duplicate it for a seamless loop
+const ribbon = document.querySelector('.ribbon');
+const group = ribbon && ribbon.querySelector('.group');
+if (group) {
+  const items = [...group.children];
+  const target = Math.max(innerWidth, screen.width);
+  for (let i = 0; i < 10 && group.scrollWidth < target; i++) {
+    items.forEach(item => group.append(item.cloneNode(true)));
+  }
+  ribbon.append(group.cloneNode(true));
 }
