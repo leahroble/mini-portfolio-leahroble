@@ -110,7 +110,7 @@ if (heroName) {
   });
 }
 
-// 2. Scroll reveals (waits for the curtain on first visit)
+// 2. Scroll reveals
 const REVEAL = '.panel, .connect, main section > h2, .panel > p, .connect > h3, .connect > p, .cards li, .timeline li, .rows li';
 const revealEls = document.querySelectorAll(REVEAL);
 revealEls.forEach(el => {
@@ -120,16 +120,14 @@ revealEls.forEach(el => {
 if (calm || !('IntersectionObserver' in window)) {
   revealEls.forEach(el => el.classList.add('in'));
 } else {
-  setTimeout(() => {
-    const io = new IntersectionObserver((entries, obs) => {
-      entries.forEach(entry => {
-        if (!entry.isIntersecting) return;
-        entry.target.classList.add('in');
-        obs.unobserve(entry.target);
-      });
-    }, { threshold: .15, rootMargin: '0px 0px -6% 0px' });
-    revealEls.forEach(el => io.observe(el));
-  }, root.classList.contains('no-intro') ? 0 : 1500);
+  const io = new IntersectionObserver((entries, obs) => {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add('in');
+      obs.unobserve(entry.target);
+    });
+  }, { threshold: .15, rootMargin: '0px 0px -6% 0px' });
+  revealEls.forEach(el => io.observe(el));
 }
 
 // 3. Scroll thread, timeline growth, ribbon lean
