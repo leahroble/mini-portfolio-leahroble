@@ -20,10 +20,18 @@
     try {
       if (localStorage.getItem('theme') === 'dark') document.documentElement.dataset.theme = 'dark';
     } catch (e) {}
+    try {
+      // Curtain plays once per session. Add ?intro to the URL to replay it.
+      const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const seen = sessionStorage.getItem('intro') && !location.search.includes('intro');
+      if (calm || seen) document.documentElement.classList.add('no-intro');
+      else sessionStorage.setItem('intro', '1');
+    } catch (e) { document.documentElement.classList.add('no-intro'); }
   </script>
   <script src="script.js" defer></script>
 </head>
 <body>
+  <div class="curtain" aria-hidden="true"><i></i><i></i><span>LR</span></div>
   <a class="skip-link" href="#main">Skip to content</a>
   <div class="spot" aria-hidden="true"></div>
 
