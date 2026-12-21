@@ -1,43 +1,159 @@
 <!DOCTYPE html>
-<html lang ="en">
-    <head>
-        <meta charset="UTF-8"/>
-        <meta name= "viewport" content= "width=device-width,initial-scale=1.0">
-        <title>Leah Roble</title>
-        <link rel="stylesheet" href="styles.css">
-        <!-- <title>"stylesheet"href="styles.css"/> -->
-    </head>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Leah D. Roble | Aspiring Digital Platform Artist</title>
+  <meta name="description" content="Personal portfolio of Leah D. Roble, an aspiring Digital Platform Artist exploring the intersection of fashion, art, and technology.">
+  <meta name="author" content="Leah D. Roble">
+  <meta name="theme-color" content="#0B090F">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Leah D. Roble | Aspiring Digital Platform Artist">
+  <meta property="og:description" content="Exploring the intersection of fashion, art, and technology.">
+  <link rel="icon" href="assets/icons/image.png" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;1,6..96,400&family=Jost:wght@300;400;500&family=Onest:wght@100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    // Apply the saved theme before the page paints
+    document.documentElement.classList.add('js');
+    try {
+      if (localStorage.getItem('theme') === 'light') document.documentElement.dataset.theme = 'light';
+    } catch (e) {}
+  </script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-    <body>
-        <header>
-            <h1>Hi, I'm Leah D.Roble </h1>
-            <p>Web Systems.Student</p>
-        </header>
+  <header class="site-header">
+    <a class="logo" href="#home" aria-label="Leah D. Roble, back to top">L<em>R</em></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" class="nav" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#interests">Interests</a>
+      <a href="#education">Education</a>
+      <a href="#achievement">Achievement</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="theme-toggle" type="button">Light mode</button>
+  </header>
 
-        <main>
-            <section>
-                <h2> About me</h2>
-                <p>I am eager to learn more about creative design art and fashion using digital tools.</p>
-            </section>
+  <main id="main">
+    <section id="home" class="hero" aria-labelledby="hero-title">
+      <svg class="drape" viewBox="0 0 600 800" preserveAspectRatio="xMaxYMid slice" aria-hidden="true" focusable="false">
+        <defs>
+          <linearGradient id="silk" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#7027A0"/>
+            <stop offset="1" stop-color="#4B267D" stop-opacity="0"/>
+          </linearGradient>
+          <linearGradient id="thread" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#D4AF37" stop-opacity="0"/>
+            <stop offset=".5" stop-color="#D4AF37"/>
+            <stop offset="1" stop-color="#D4AF37" stop-opacity="0"/>
+          </linearGradient>
+        </defs>
+        <path fill="url(#silk)" d="M390 0C250 150 520 270 360 430S130 620 210 800C330 690 330 590 470 470S520 190 600 90V0Z"/>
+        <path fill="url(#silk)" opacity=".55" d="M520 0C400 190 620 320 450 500S300 690 360 800C500 720 620 560 600 380V0Z"/>
+        <path fill="url(#thread)" d="M430 20C300 180 540 290 390 450S190 650 225 780C225 640 270 580 405 440S320 180 430 20Z"/>
+      </svg>
+      <span class="spark spark-1" aria-hidden="true"></span>
+      <span class="spark spark-2" aria-hidden="true"></span>
+      <span class="spark spark-3" aria-hidden="true"></span>
 
-            <section>
-                <h2>My Projects</h2>
-                <div class="card">
-                    <h3>Mini Portfolio</h3>
-                    <p> A simple website built with HTML CSS,and JavaScript.</p>
-                </div>
-                
-                <div class="card">
-                    <h3>Project 2</h3>
-                    <p> This artistic sketch serves as the foundation blueprint blending creative visoin with technical structure.</p>
-                </div>
-            </section>
+      <div class="hero-content">
+        <p class="eyebrow rise">Aspiring Digital Platform Artist</p>
+        <h1 id="hero-title">
+          <span class="line rise">LEAH D.</span>
+          <span class="line line-gold">ROBLE</span>
+        </h1>
+        <p class="lead rise">Exploring the intersection of <em>fashion</em>, <em>art</em>, and <em>technology</em>.</p>
+        <div class="actions rise">
+          <a class="btn btn-primary" href="#about">Explore My Profile</a>
+          <a class="btn btn-soft" href="#contact">Get in Touch</a>
+        </div>
+      </div>
+    </section>
 
-            <section>
-                <h2>Contact</h2>
-                <p>Email:<a href="emailto:@example.com">,leah.roble02@gmail.com</a></p>
-            </section>
-        </main>
-        <script src=" script.js"></script>
-    </body>
+    <section id="about" class="section about" aria-labelledby="about-title">
+      <h2 id="about-title" class="reveal">A Little About <em>Me</em></h2>
+      <div class="about-text reveal">
+        <p class="intro">I'm Leah D. Roble, an aspiring Digital Platform Artist with a passion for fashion art and creative expression. I am currently pursuing a Bachelor of Science in Information Technology at Cebu Technological University — Danao Campus.</p>
+        <p>I enjoy exploring how creativity and technology can come together to create meaningful digital experiences. As I continue my academic journey, I look forward to developing my creative perspective and discovering new opportunities in the digital world.</p>
+      </div>
+    </section>
+
+    <section id="interests" class="section" aria-labelledby="interests-title">
+      <h2 id="interests-title" class="reveal">Things I Love to <em>Explore</em></h2>
+      <ul class="interests">
+        <li class="card reveal"><span class="num" aria-hidden="true">01</span><h3>Fashion Art</h3></li>
+        <li class="card reveal"><span class="num" aria-hidden="true">02</span><h3>Digital Creativity</h3></li>
+        <li class="card reveal"><span class="num" aria-hidden="true">03</span><h3>Visual Aesthetics</h3></li>
+        <li class="card reveal"><span class="num" aria-hidden="true">04</span><h3>Fashion and Technology</h3></li>
+      </ul>
+    </section>
+
+    <section id="education" class="section" aria-labelledby="education-title">
+      <h2 id="education-title" class="reveal">My Academic <em>Journey</em></h2>
+      <ol class="timeline">
+        <li class="entry reveal">
+          <p class="years">2024 – Present</p>
+          <div class="card">
+            <h3>Bachelor of Science in Information Technology</h3>
+            <p>Cebu Technological University — Danao Campus</p>
+          </div>
+        </li>
+        <li class="entry reveal">
+          <p class="years">2019 – 2021</p>
+          <div class="card">
+            <h3>General Academic Strand</h3>
+            <p>Catmon Integrated School</p>
+            <p class="honor">Academic Recognition: With Honors</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section id="achievement" class="section achievement" aria-labelledby="achievement-title">
+      <h2 id="achievement-title" class="reveal">A Milestone Worth <em>Celebrating</em></h2>
+      <div class="milestone reveal">
+        <p class="big gold-text">With Honors</p>
+        <p class="sub">High School Graduate</p>
+        <p>General Academic Strand<br>Catmon Integrated School<br>2019 – 2021</p>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact" aria-labelledby="contact-title">
+      <h2 id="contact-title" class="reveal">Let's <em>Connect</em></h2>
+      <p class="reveal">Have something creative in mind? Feel free to reach out and connect with me.</p>
+      <ul class="socials reveal">
+        <li>
+          <a class="social" href="mailto:leah.roble02@gmail.com">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5.500A1.500 1.500 0 0 1 3.500 4h17A1.500 1.500 0 0 1 22 5.500L12 12ZM2 8l10 6.500L22 8v10.500a1.500 1.500 0 0 1-1.500 1.500h-17A1.500 1.500 0 0 1 2 18.500Z"/></svg>
+            <span><strong>Email</strong><small>leah.roble02@gmail.com</small></span>
+          </a>
+        </li>
+        <li>
+          <a class="social" href="https://github.com/leahroble/" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.580 0 0 3.580 0 8c0 3.540 2.290 6.530 5.470 7.590.400.070.550-.170.550-.380 0-.190-.010-.820-.010-1.490-2.010.370-2.530-.490-2.690-.940-.090-.230-.480-.940-.820-1.130-.280-.150-.680-.520-.010-.530.630-.010 1.080.580 1.230.820.720 1.210 1.870.870 2.330.660.070-.520.280-.870.510-1.070-1.780-.200-3.640-.890-3.640-3.950 0-.870.310-1.590.820-2.150-.080-.200-.360-1.020.080-2.120 0 0 .670-.210 2.200.820.640-.180 1.320-.270 2-.270s1.360.090 2 .270c1.530-1.040 2.200-.820 2.200-.820.440 1.100.160 1.920.080 2.120.510.560.820 1.270.820 2.150 0 3.070-1.870 3.750-3.650 3.950.290.250.540.730.540 1.480 0 1.070-.010 1.930-.010 2.200 0 .210.150.460.550.380A8.010 8.010 0 0 0 16 8c0-4.420-3.580-8-8-8Z"/></svg>
+            <span><strong>GitHub</strong><small>github.com/leahroble</small></span>
+            <span class="sr-only">(opens in a new tab)</span>
+          </a>
+        </li>
+        <li>
+          <a class="social" href="https://www.facebook.com/lea.roble.94" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8.500V6.800c0-.800.500-1 1-1h2.500V2h-3.400C10.700 2 9.500 4.300 9.500 6.500v2H7V12h2.500v10H14V12h3l.500-3.500Z"/></svg>
+            <span><strong>Facebook</strong><small>facebook.com/lea.roble.94</small></span>
+            <span class="sr-only">(opens in a new tab)</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Leah D. Roble. All rights reserved.</p>
+  </footer>
+</body>
 </html>
